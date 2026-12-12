@@ -57,11 +57,14 @@ An Echo Dot with working hardware can have a second life as a local voice assist
 |---|---|---|
 | Donut | Compatible  | ✅ |
 | Crumpet | Compatible  | ✅ |
-| Clock version | Working as standard Dot. Clock not tested | 🟨 |
+| Clock version | Clock works. Must be implemented in v2.1 | 🟨 |
 
 ## Stay updated with the latest news!
 - [The Campaign is now live!](https://www.crowdsupply.com/aaelectronics/localdot/updates/our-campaign-is-now-live)
 - [Answering some common questions about LocalDot](https://www.crowdsupply.com/aaelectronics/localdot/updates/answering-some-common-questions)
+- [We've Been Reviewed](https://www.crowdsupply.com/aaelectronics/localdot/updates/weve-been-reviewed)
+- [About Custom Wake Words](https://www.crowdsupply.com/aaelectronics/localdot/updates/about-custom-wake-words)
+
 
 
 ## Follow the project 
